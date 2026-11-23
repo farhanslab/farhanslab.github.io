@@ -47,7 +47,8 @@ pseudonymous form, and use them only to improve the app.
 - **Consent:** users in the European Economic Area, the UK and Switzerland are asked for consent before personalised
   ads are shown, and can change their choice in the app.
 - **Delete local data:** uninstall the app, or clear its storage in your phone's settings.
-- **Analytics data:** contact us with your request; analytics data is not linked to your name or email.
+- **Analytics data:** contact us with your request. Analytics data is pseudonymous: it isn't linked to your
+  identity, and the app has no accounts.
 
 ## Data retention
 

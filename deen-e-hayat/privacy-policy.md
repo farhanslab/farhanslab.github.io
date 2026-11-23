@@ -67,7 +67,8 @@ pseudonymous form, and use them only to improve the app.
   starts. Ads, Firebase Analytics and Crashlytics stay off until that choice is known, and then follow it. You can change
   your choice at any time in the app under Settings → Privacy options.
 - **Delete local data:** uninstall the app, or clear its storage in your phone's settings.
-- **Analytics data:** contact us with your request; analytics data is not linked to your name or email.
+- **Analytics data:** contact us with your request. Analytics data is pseudonymous: it isn't linked to your
+  identity, and the app has no accounts.
 
 ## Data retention
 
