@@ -1,6 +1,6 @@
 # Privacy Policy — Deen-e-Hayat
 
-Effective date: 16 November 2026
+Effective date: 29 November 2026
 
 Deen-e-Hayat ("the app") is developed by Farhan's Lab ("we"). This policy explains what information the app
 handles and why.
@@ -43,7 +43,7 @@ location from the app, your settings, your tasbih counts or the amounts you type
 | Google Firebase Crashlytics | Find and fix crashes | Crash stack traces, device model, OS version, app version, installation identifier, device state at the time of the crash |
 | Google AdMob | Show ads, which keep the app free | Advertising ID, IP address, device and app information, ad interactions. Ads may be personalised where you have allowed it |
 
-Ads appear only as banners at the bottom of the Home, Qibla and Tasbih screens. There are no ads on the Qur'an and
+Ads appear only as banners on the Home, Qibla and Tasbih screens, and on the Prayer settings, Zakat calculator and Open source licenses pages. There are no ads on the Qur'an and
 hadith screens.
 
 How Google uses this information: https://policies.google.com/technologies/partner-sites  
