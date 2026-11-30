@@ -1,6 +1,6 @@
 # Privacy Policy — Deen-e-Hayat
 
-Effective date: 29 November 2026
+Effective date: 30 November 2026
 
 Deen-e-Hayat ("the app") is developed by Farhan's Lab ("we"). This policy explains what information the app
 handles and why.
@@ -19,23 +19,29 @@ handles and why.
   and reads it once. It is used to calculate prayer times, the Qibla direction and your nearest district, and to correct
   the compass. It is saved only in the app's private storage, is excluded from Android backups and device transfers,
   and is never sent to us, to Google or to anyone else. You can choose one of Bangladesh's 64 districts instead.
-- **Prayer settings** (calculation method, Asr method, which prayer reminders are on). Saved on your phone only.
+- **Prayer settings** (calculation method, Asr method, which prayer reminders are on and how they alert you: notification,
+  azan or voice). Saved on your phone only.
 - **Tasbih counts** (current count, target, rounds and lifetime total). Saved on your phone only.
+- **Amalnama tracker** (which prayers and other deeds you ticked each day). Saved only in the app's private storage,
+  excluded from Android backups and device transfers, and never sent anywhere.
+- **Learn progress** (which verses, hadiths and duas you have learnt, your points and hearts 🤲). Saved on your phone only.
 - **App settings** (language, theme, accent colour). Saved on your phone only.
 - **Zakat calculator amounts** you type are kept in memory while you use the calculator and are never saved or sent.
-- **Prayer reminders** are scheduled on your phone as local notifications. Nothing is sent to a server to deliver them.
+- **Prayer reminders** are scheduled on your phone as local alarms. They show a notification and, if you choose, play the
+  azan (built into the app) or speak the prayer time with your phone's text-to-speech engine. Nothing is sent to a
+  server to deliver them, and the only text spoken is the prayer's name.
 - **Home screen widgets** show prayer times, your tasbih count and the Qibla direction using the same on-device data.
 - **Images you save or share** (a Qur'an verse, dua or hadith as a card) are created on your phone and go only where you
   choose to save or share them. On Android 9 and older, saving asks for storage permission.
 
-Settings and tasbih counts (but not your location) may be included in your own Android backup, which Android encrypts
+Settings, tasbih counts and Learn progress (but not your location or Amalnama log) may be included in your own Android backup, which Android encrypts
 and stores in your Google account if backups are turned on. Uninstalling the app or clearing its data deletes all of
 the information above from your phone.
 
 ## Information collected by third-party services
 
 The app uses the following Google services. They may collect information automatically. None of them receive your
-location from the app, your settings, your tasbih counts or the amounts you type.
+location from the app, your settings, your tasbih counts, your Amalnama log, your Learn progress or the amounts you type.
 
 | Service | Purpose | Information collected |
 |---|---|---|
@@ -43,8 +49,10 @@ location from the app, your settings, your tasbih counts or the amounts you type
 | Google Firebase Crashlytics | Find and fix crashes | Crash stack traces, device model, OS version, app version, installation identifier, device state at the time of the crash |
 | Google AdMob | Show ads, which keep the app free | Advertising ID, IP address, device and app information, ad interactions. Ads may be personalised where you have allowed it |
 
-Ads appear only as banners on the Home, Qibla and Tasbih screens, and on the Prayer settings, Zakat calculator and Open source licenses pages. There are no ads on the Qur'an and
-hadith screens.
+Ads appear only as banners on the Home, Qibla, Tasbih and Learn screens, and on the Prayer settings, Zakat calculator,
+Amalnama calendar and Open source licenses pages. On the Learn screen, when you run out of hearts, you can choose to
+watch a rewarded video ad to refill them; it never plays unless you tap it. There are no ads on the Qur'an, hadith and
+dua screens or on Learn lessons.
 
 How Google uses this information: https://policies.google.com/technologies/partner-sites  
 Google Privacy Policy: https://policies.google.com/privacy  
@@ -67,8 +75,7 @@ pseudonymous form, and use them only to improve the app.
   starts. Ads, Firebase Analytics and Crashlytics stay off until that choice is known, and then follow it. You can change
   your choice at any time in the app under Settings → Privacy options.
 - **Delete local data:** uninstall the app, or clear its storage in your phone's settings.
-- **Analytics data:** contact us with your request. Analytics data is pseudonymous: it isn't linked to your
-  identity, and the app has no accounts.
+- **Analytics data:** contact us with your request; analytics data is not linked to your name or email.
 
 ## Data retention
 
