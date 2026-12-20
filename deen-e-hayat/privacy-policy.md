@@ -25,6 +25,7 @@ handles and why.
 - **Amalnama tracker** (which prayers and other deeds you ticked each day). Saved only in the app's private storage,
   excluded from Android backups and device transfers, and never sent anywhere.
 - **Learn progress** (which verses, hadiths and duas you have learnt, your points and hearts 🤲). Saved on your phone only.
+- **Bookmarks** (which verses, hadiths, duas and other texts you bookmarked). Saved on your phone only.
 - **App settings** (language, theme, accent colour). Saved on your phone only.
 - **Zakat calculator amounts** you type are kept in memory while you use the calculator and are never saved or sent.
 - **Prayer reminders** are scheduled on your phone as local alarms. They show a notification and, if you choose, play the
@@ -34,14 +35,14 @@ handles and why.
 - **Images you save or share** (a Qur'an verse, dua or hadith as a card) are created on your phone and go only where you
   choose to save or share them. On Android 9 and older, saving asks for storage permission.
 
-Settings, tasbih counts and Learn progress (but not your location or Amalnama log) may be included in your own Android backup, which Android encrypts
+Settings, tasbih counts, Learn progress and bookmarks (but not your location or Amalnama log) may be included in your own Android backup, which Android encrypts
 and stores in your Google account if backups are turned on. Uninstalling the app or clearing its data deletes all of
 the information above from your phone.
 
 ## Information collected by third-party services
 
 The app uses the following Google services. They may collect information automatically. None of them receive your
-location from the app, your settings, your tasbih counts, your Amalnama log, your Learn progress or the amounts you type.
+location from the app, your settings, your tasbih counts, your Amalnama log, your Learn progress, your bookmarks or the amounts you type.
 
 | Service | Purpose | Information collected |
 |---|---|---|
