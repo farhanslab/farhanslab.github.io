@@ -70,7 +70,10 @@ pseudonymous form, and use them only to improve the app.
 - **Delete your data:** delete a profile in the app (Settings → Profiles), which also deletes its photo and its saved
   CVs; or uninstall the app, or clear its storage in your phone's settings. Exported files in Downloads can be deleted
   with your file manager.
-- **Analytics data:** contact us with your request; analytics data is not linked to your name or email.
+- **Analytics, crash and advertising data:** this data is pseudonymous: it is linked to random app and advertising
+  IDs, never to your name, email or phone number, so we can't find or delete one person's data on request. It is
+  deleted automatically (see Data retention). To stop or limit it, withdraw consent under Settings → Privacy options
+  (EEA, UK and Switzerland), reset or delete your advertising ID in your phone's settings, or uninstall the app.
 
 ## Data retention
 

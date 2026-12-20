@@ -1,4 +1,4 @@
-# Terms and Conditions — CV Resume Maker
+# Terms of Service — CV Resume Maker
 
 Effective date: 20 December 2026
 
