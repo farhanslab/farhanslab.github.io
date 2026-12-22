@@ -41,7 +41,7 @@ and privacy policies apply to them. Ads and analytics never receive your text. W
 individual ads; if you see an inappropriate one, please tell us.
 
 How we handle your information is explained in our
-[Privacy Policy](https://farhanslab.github.io/bangla-toolbox/privacy-policy).
+[Privacy Policy](https://farhanslab.github.io/biu-bangla-toolkit/privacy-policy).
 
 ## No warranty
 

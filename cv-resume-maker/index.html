@@ -1,10 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>CV Resume Maker</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CV Resume Maker সিভি বানাও</title>
+<meta name="description" content="Make a professional CV on your phone in Bangla or English. 11 templates, PDF and Word, cover letters. Works offline, no sign-in.">
+<meta name="theme-color" content="#0b5cb5">
+<link rel="canonical" href="https://farhanslab.github.io/cv-resume-maker/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="CV Resume Maker সিভি বানাও">
+<meta property="og:description" content="Make a professional CV in Bangla or English. PDF and Word, works offline.">
+<meta property="og:url" content="https://farhanslab.github.io/cv-resume-maker/">
+<meta property="og:image" content="https://farhanslab.github.io/cv-resume-maker/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../assets/site.css">
+<style>
+:root{--font:"Hind Siliguri",system-ui,sans-serif;--bg:#fff;--ink:#0c2340;--btn:#ffd24a;--btn-ink:#0c2340}
+h1,h2{font-weight:700;letter-spacing:-.015em}
+.top{background:linear-gradient(150deg,#1a7fdc,#0050a0);color:#fff;overflow:clip}
+.hero{padding-top:clamp(12px,2vw,28px);padding-bottom:0}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero .cta{padding-bottom:clamp(8px,3vw,40px)}
+h1{font-size:clamp(42px,5.6vw,76px);line-height:1.04}
+h1 span{display:block;margin-top:.14em}
+.lead{font-size:clamp(18px,1.6vw,21px);max-width:29em;margin:20px 0 28px}
+.soon{display:inline-flex;align-items:center;min-height:54px;padding:8px 24px;border-radius:14px;background:#ffd24a;color:#0c2340;font-weight:700}
+.fan{position:relative;height:clamp(350px,43vw,560px)}
+.fan img{position:absolute;border-radius:8px;box-shadow:0 26px 50px -12px rgb(0 20 60/.6)}
+.fan img:nth-child(1){width:56%;left:-3%;top:17%;transform:rotate(-10deg)}
+.fan img:nth-child(2){width:56%;right:-3%;top:17%;transform:rotate(10deg)}
+.fan img:nth-child(3){width:64%;left:18%;top:6%}
+h2{font-size:clamp(33px,4.2vw,56px)}
+.sub{font-size:19px;margin-top:14px;max-width:36em}
+.gal{padding-inline:0}
+.gal .in{padding-inline:var(--gut);max-width:none}
+.strip{display:flex;gap:22px;overflow-x:auto;padding:36px var(--gut) 28px;scroll-snap-type:x proximity;scroll-padding-inline:var(--gut)}
+.strip li{flex:0 0 clamp(210px,23vw,290px);scroll-snap-align:start}
+.strip img{border-radius:6px;box-shadow:0 0 0 1px #d6dfea,0 14px 28px -12px rgb(12 35 64/.35)}
+.strip b{display:block;margin-top:14px;font-size:19px;font-weight:600}
+.colour{--c:#0b4f8a;background:var(--c);color:#fff;transition:background .3s}
+.colour .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.85fr);gap:clamp(28px,6vw,90px);align-items:center}
+.colour figure img{border-radius:8px;box-shadow:0 26px 50px -12px rgb(0 0 0/.5);width:100%;max-width:470px;margin-inline:auto}
+fieldset{border:0;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:14px}
+legend{font-weight:600;margin-bottom:12px;padding:0}
+.sw{position:relative;width:52px;height:52px}
+.sw input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.sw span{display:block;height:100%;border-radius:50%;background:var(--s);border:3px solid rgb(255 255 255/.65);pointer-events:none}
+.sw input:checked+span{border-color:#fff;box-shadow:0 0 0 4px #ffd24a}
+.sw input:focus-visible+span{outline:3px solid #fff;outline-offset:6px}
+.bn{background:#ffd24a}
+.bn .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1fr);gap:clamp(28px,6vw,90px);align-items:center}
+.bn figure img{border-radius:8px;box-shadow:0 24px 44px -14px rgb(80 55 0/.55);width:100%;max-width:470px;margin-inline:auto}
+.steps ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:36px;counter-reset:n}
+.steps h3{font-size:25px;margin-bottom:8px}
+.let{background:#e3effc}
+.let .in{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,6vw,90px);align-items:center}
+.let .phone{max-width:310px;margin-inline:auto}
+.let li{padding:16px 0;border-top:1px solid #a9c6e6;font-size:19px}.let li b{display:block;font-size:22px}
+.let ul{margin-top:26px}
+.end{background:#0050a0;color:#fff}
+.end p{max-width:38em;margin:14px 0 28px;font-size:19px}
+@media(max-width:820px){.hero .in,.colour .in,.bn .in,.let .in,.steps ol{grid-template-columns:minmax(0,1fr)}.bn .t{order:-1}.fan{height:clamp(330px,88vw,640px);max-width:560px;width:100%;margin-inline:auto}}
+</style>
 </head>
 <body>
-    <h1>CV Resume Maker</h1>
+<a class="skip" href="#main">Skip to content</a>
+<div class="top">
+  <header class="nav"><a class="brand" href="./"><img src="img/icon.webp" width="256" height="256" alt="">CV Resume Maker</a><nav aria-label="Main"><ul><li class="opt"><a href="#templates">Templates</a></li><li><a href="../">Farhan's Lab</a></li></ul></nav></header>
+  <div class="band hero"><div class="in">
+    <div><h1>A proper CV, made on your phone <span lang="bn">সিভি বানাও</span></h1>
+      <p class="lead">Fill in your details once, pick a template, and save a PDF or Word file that is ready to send. In Bangla or English, even offline.</p>
+      <div class="cta"><span class="soon">Coming soon to Google Play</span><span>Free for Android, with ads</span></div></div>
+    <div class="fan"><img src="img/t-sidebar.webp" width="540" height="764" alt=""><img src="img/t-framed.webp" width="540" height="764" alt=""><img src="img/t-bd_standard.webp" width="540" height="764" alt="A CV in the Bangladeshi Standard template"></div>
+  </div></div>
+</div>
+<main id="main">
+  <section class="band gal" id="templates"><div class="in"><h2>11 templates, one set of details</h2><p class="sub">Start with the format employers in Bangladesh expect, or switch to any other. Nothing has to be typed again.</p></div>
+    <ul class="strip" id="strip" tabindex="0" aria-label="Templates, scroll sideways"></ul></section>
+  <section class="band colour" id="colour"><div class="in">
+    <div><h2>Pick your colour</h2><p class="sub">Every template takes the colour you choose. This is the Modern template, exactly as the app draws it.</p>
+      <fieldset id="sws"><legend>CV colour</legend></fieldset></div>
+    <figure><img id="cvimg" src="img/c-blue.webp" width="700" height="990" alt="Sample CV in the Modern template"></figure>
+  </div></section>
+  <section class="band steps"><div class="in"><h2>From blank to sent</h2>
+    <ol><li><h3>Make a profile</h3><p>Work, education, skills, projects, references and a photo if you want one. Keep separate profiles for your siblings and friends.</p></li>
+      <li><h3>Arrange it</h3><p>Choose a template, drag sections into order and hide the ones you don't need.</p></li>
+      <li><h3>Save and send</h3><p>PDF for applying and printing, Word for editing later. Ads never appear in your files.</p></li></ol></div></section>
+  <section class="band bn"><div class="in">
+    <figure><img src="img/bangla.webp" width="700" height="990" loading="lazy" alt="Sample CV written in Bangla, with Bangla headings, education table and declaration"></figure>
+    <div class="t"><h2 lang="bn">বাংলায় লিখুন, বাংলায় সিভি</h2><p class="sub">Write in Bangla and the headings switch to Bangla by themselves, along with the education table and the signed declaration.</p></div>
+  </div></section>
+  <section class="band let"><div class="in">
+    <div><h2>Letters, already drafted</h2><p class="sub">The app writes a first draft from your profile. Change what you like and save it as PDF or Word.</p>
+      <ul><li><b>Cover letter</b>To send along with your CV</li><li><b>Resignation letter</b>To leave a job on good terms</li><li><b>Promotion request</b>To ask your organisation for the next step</li></ul></div>
+    <div class="phone"><img src="img/letters.webp" width="560" height="1202" loading="lazy" alt="Choosing a letter in the app"></div>
+  </div></section>
+  <section class="band end"><div class="in"><h2>Your CV stays with you</h2><p>Names, photos and phone numbers are saved on your phone and never uploaded to us. There is no account to make. Google's ad and analytics services collect device and usage data, never your CV.</p><span class="soon">Coming soon to Google Play</span></div></section>
+</main>
+<footer class="foot"><div class="in"><p>CV Resume Maker is made by <a href="../">Farhan's Lab</a>. The people in the sample CVs are fictional.</p><ul><li><a href="privacy-policy">Privacy policy</a></li><li><a href="terms-of-service">Terms of service</a></li><li><a href="mailto:devopsqazi@gmail.com">Contact</a></li></ul></div></footer>
+<script>
+{const el=id=>document.getElementById(id);
+el('strip').innerHTML=[['bd_standard','Bangladeshi Standard'],['modern','Modern'],['fresher','Fresher'],['photo_strip','Photo Strip'],['classic','Classic'],['international','International'],['sidebar','Sidebar'],['formal','Formal'],['profile_card','Profile Card'],['framed','Framed'],['minimal','Minimal Serif']]
+ .map(([f,n],i)=>`<li><img src="img/t-${f}.webp" width="540" height="764" ${i>4?'loading="lazy"':''} alt="${n} template"><b>${n}</b></li>`).join('');
+const cs=[['blue','#0b4f8a'],['navy','#1c3657'],['teal','#00695c'],['green','#2e7d32'],['maroon','#7b1f2e'],['violet','#5e35b1'],['orange','#b3541e']];
+el('sws').insertAdjacentHTML('beforeend',cs.map(([n,c],i)=>`<label class="sw" style="--s:${c}"><input type="radio" name="c" id="c-${n}" value="${n}" aria-label="${n}"${i?'':' checked'}><span></span></label>`).join(''));
+el('sws').addEventListener('change',e=>{const c=cs.find(x=>x[0]===e.target.value);el('cvimg').src=`img/c-${c[0]}.webp`;el('colour').style.setProperty('--c',c[1])});
+addEventListener('load',()=>cs.forEach(([n])=>{new Image().src=`img/c-${n}.webp`}))}
+</script>
 </body>
 </html>
