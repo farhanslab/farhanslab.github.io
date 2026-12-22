@@ -18,7 +18,8 @@ CV Resume Maker helps you make a professional CV or resume in minutes, in Englis
 
 TEMPLATES
 • Bangladeshi Standard: the format employers in Bangladesh expect, with passport photo, career objective, education table and declaration
-• Classic, Modern, Sidebar and Minimal designs for every kind of job
+• Fresher: education and projects first, made for your first job
+• Formal, International, Photo Strip, Profile Card, Framed, Classic, Modern, Sidebar and Minimal designs
 • Pick your CV's color
 • Switch templates any time: your details stay the same
 
@@ -32,6 +33,11 @@ YOUR CV, YOUR WAY
 • Hide any section you don't need
 • Add your photo
 • Work experience, education, skills, projects, certificates, languages, references and personal details
+
+LETTERS
+• Cover letters, resignation letters and promotion requests
+• The app writes a first draft from your profile, you change what you like
+• Save as PDF or Word, in Bangla or English
 
 BANGLA AND ENGLISH
 • Write your CV in Bangla and the headings switch to Bangla automatically
@@ -65,7 +71,8 @@ CV Resume Maker দিয়ে ফোনেই কয়েক মিনিট�
 
 টেমপ্লেট
 • বাংলাদেশি স্ট্যান্ডার্ড: বাংলাদেশের চাকরিদাতারা যে ফরম্যাট চান, পাসপোর্ট ছবি, ক্যারিয়ার উদ্দেশ্য, শিক্ষাগত যোগ্যতার টেবিল ও ঘোষণাসহ
-• ক্লাসিক, মডার্ন, সাইডবার ও মিনিমাল ডিজাইন, সব ধরনের চাকরির জন্য
+• ফ্রেশার: শিক্ষা ও প্রজেক্ট আগে, প্রথম চাকরির জন্য তৈরি
+• ফরমাল, ইন্টারন্যাশনাল, ফটো স্ট্রিপ, প্রোফাইল কার্ড, ফ্রেমড, ক্লাসিক, মডার্ন, সাইডবার ও মিনিমাল ডিজাইন
 • সিভির রং নিজে বেছে নিন
 • যেকোনো সময় টেমপ্লেট বদলান, আপনার তথ্য একই থাকবে
 
@@ -79,6 +86,11 @@ CV Resume Maker দিয়ে ফোনেই কয়েক মিনিট�
 • দরকার নেই এমন অংশ লুকিয়ে রাখুন
 • নিজের ছবি যোগ করুন
 • কাজের অভিজ্ঞতা, শিক্ষা, দক্ষতা, প্রজেক্ট, সার্টিফিকেট, ভাষা, রেফারেন্স ও ব্যক্তিগত তথ্য
+
+চিঠি
+• কভার লেটার, পদত্যাগপত্র ও পদোন্নতির আবেদন
+• আপনার প্রোফাইল থেকে অ্যাপ প্রথম খসড়া লিখে দেয়, আপনি ইচ্ছেমতো বদলে নিন
+• PDF বা Word হিসেবে সেভ করুন, বাংলা বা ইংরেজিতে
 
 বাংলা ও ইংরেজি
 • বাংলায় সিভি লিখলে শিরোনামগুলোও নিজে থেকেই বাংলা হয়ে যায়
